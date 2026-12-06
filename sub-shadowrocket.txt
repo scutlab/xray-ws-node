@@ -1,0 +1,5 @@
+http://118.200.237.152:8118#SG-1-Singtel
+http://180.34.95.17:8080#JP-1-NTT-Yokohama
+http://61.118.38.234:60808#JP-2-NTT-Ishigaki
+socks://NTAuMjIyLjEyMC4yNDM6MTA4MA#US-1-Comcast
+socks://MTg0LjE3OC4xNzIuMTc6NDE0NQ#US-backup-Cox
