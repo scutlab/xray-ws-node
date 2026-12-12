@@ -1,3 +1,2 @@
-socks://NTguODkuODIuMjA5OjEwODA=#JP-1-NTT-Tokyo
-socks://NTAuMjQyLjU1Ljg1OjEwODA=#US-1-Comcast
-socks://MjQuMjQwLjIwMS4yMTI6MTA4MA==#US-backup-Spectrum
+socks://58.89.82.209:1080#JP-1-NTT-Tokyo
+socks://50.242.55.85:1080#US-1-Comcast
